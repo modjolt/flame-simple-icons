@@ -1,0 +1,58 @@
+{
+  "apexMod": 2,
+  "minEngine": "0.1.0",
+  "madeWith": "0.3.0-rc.23",
+  "id": "simple-icons",
+  "title": "Brand icons from Simple Icons for Flame apps and bookmarks (si:github)",
+  "author": "ModJolt",
+  "app": "pawelmalak/flame",
+  "upstream": "https://github.com/pawelmalak/flame.git",
+  "base": {
+    "ref": "v2.4.0",
+    "sha": "069b6690d9fa7a24a6e7727386ab85148c89b90e"
+  },
+  "requires": [],
+  "checks": [
+    {
+      "name": "simple-icons-render",
+      "run": "node \"$MODJOLT_CHECKS/icons.mjs\" simple-icons"
+    },
+    {
+      "name": "stock-icons-unchanged",
+      "run": "node \"$MODJOLT_CHECKS/icons.mjs\" unchanged"
+    }
+  ],
+  "files": [
+    "client/package-lock.json",
+    "client/package.json",
+    "client/src/components/UI/Icons/Icon/Icon.tsx",
+    "client/src/utility/iconParser.ts"
+  ],
+  "guards": [
+    "stock-icons-unchanged"
+  ],
+  "evidence": {
+    "state": "verified",
+    "proven": [
+      "simple-icons-render"
+    ],
+    "guards": [
+      "stock-icons-unchanged"
+    ],
+    "on": {
+      "version": "v2.4.0",
+      "commit": "069b6690d9fa7a24a6e7727386ab85148c89b90e",
+      "os": "darwin-arm64",
+      "node": "22.22.1",
+      "date": "2026-12-12"
+    }
+  },
+  "setup": {
+    "install": "npm ci && npm ci --prefix client",
+    "hints": [],
+    "run": "cd {copy} && (cd client && BUILD_PATH=../public node_modules/.bin/react-scripts build) && npm start",
+    "build": "rm -rf \"$MODJOLT_BUILD/app\" && mkdir -p \"$MODJOLT_BUILD/app\" && (cd client && BUILD_PATH=\"$MODJOLT_BUILD/app/public\" GENERATE_SOURCEMAP=false node_modules/.bin/react-scripts build) && cp -R server.js api.js Socket.js Sockets.js controllers db middleware models routes utils \"$MODJOLT_BUILD/app/\" && ln -s \"$PWD/node_modules\" \"$MODJOLT_BUILD/app/node_modules\"",
+    "test": "cd client && CI=true node_modules/.bin/react-scripts test --watchAll=false --passWithNoTests"
+  },
+  "hash": "0efb727b9ce92a379fb63760bf6f47c80fcf59dd0855e35182e62a699388ced0"
+}
