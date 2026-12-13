@@ -8,19 +8,19 @@ Type `si:github`, `si:docker` or any [Simple Icons](https://simpleicons.org) slu
 
 ## Try this mod
 
-**Where it works** (ModJolt 0.4.0-rc.2, adding this mod as someone else's code):
+**Where it works** (ModJolt 0.4.0-rc.3, adding this mod as someone else's code):
 
 | System | This mod | How we know |
 |---|---|---|
-| macOS (Apple silicon) | Not supported in 0.4.0-rc.2 | Its checks drive a browser, and on macOS ModJolt starts no browser for someone else's code. After your approval the import stops with the reason; `modjolt abort` leaves the mod out. |
-| Linux | Not yet verified | Tried by the maintainers, not verified yet: 0.4.0-rc.2's isolated install refuses its recorded install command (two chained npm ci), so the Debian 13 VM run stopped before its checks. |
+| macOS (Apple silicon) | Not supported in 0.4.0-rc.3 | Its checks drive a browser, and on macOS ModJolt starts no browser for someone else's code. After your approval the import stops with the reason; `modjolt abort` leaves the mod out. |
+| Linux | Not yet verified | Tried by the maintainers, not verified yet: its dependencies install in client/; for someone else's code 0.4.0-rc.2 installs dependencies only at the app's top folder, in its two isolated steps, and no accepted install form reaches a second lock file in a subfolder (a cd, --prefix or workspace link is refused; build and checks run without network), so this needs a ModJolt change (backlog E60). |
 
 Build notes: Node.js 22. Builds the app before its checks.
 
 For Linux: paste this into Claude Code on a Linux machine. This mod is not yet verified on Linux; browser checks of someone else's mods are verified there only in the maintainers' virtual machines, never on real hardware. On a Mac it stops after your approval (see above).
 
 ```text
-Give me pawelmalak/flame with this exact mod: https://github.com/modjolt/flame-simple-icons/tree/ccf77e23c885a7f4c6d314b9dcee92f80ea42f14/simple-icons and nothing else. If ModJolt is not installed, get it only from its official release https://github.com/modjolt/modjolt/releases/tag/v0.4.0-rc.2 and, before installing, verify the release and asset attestations with gh and check that the archive's SHA-256 is 09773da947a08d640c4d4aff7e0b2ada770cc4765cc15750557ea306b13207db. Use a fresh copy of the Flame version the mod names. Show me what the mods change and stop for my own approval before any third-party code runs. Then open the working app. Stop if any verification fails.
+Give me pawelmalak/flame with this exact mod: https://github.com/modjolt/flame-simple-icons/tree/ccf77e23c885a7f4c6d314b9dcee92f80ea42f14/simple-icons and nothing else. If ModJolt is not installed, get it only from its official release https://github.com/modjolt/modjolt/releases/tag/v0.4.0-rc.3 and, before installing, verify the release and asset attestations with gh and check that the archive's SHA-256 is 0157dd5af28eb511f6777d3ef3fb35b0e6e86d9928a8ddb3c059999b18410053. Use a fresh copy of the Flame version the mod names. Show me what the mods change and stop for my own approval before any third-party code runs. Then open the working app. Stop if any verification fails.
 ```
 
 This link is pinned to one exact version (commit `ccf77e23c885a7f4c6d314b9dcee92f80ea42f14`); this page can change, the pinned files can't.
