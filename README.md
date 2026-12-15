@@ -22,7 +22,7 @@ Type `si:github`, `si:docker` or any [Simple Icons](https://simpleicons.org) slu
 **2.** On Linux, paste. It has not been checked there yet. On a Mac, this does not produce a running app.
 
 ```text
-Give me pawelmalak/flame with this exact mod: https://github.com/modjolt/flame-simple-icons/tree/ccf77e23c885a7f4c6d314b9dcee92f80ea42f14/simple-icons and nothing else. Use ModJolt from its Claude Code plugin; if ModJolt is not installed, stop and ask me to run /plugin install modjolt --marketplace modjolt/modjolt first. Use a fresh copy of the flame version the mod names. Show me what the mod changes and stop for my own approval before any third-party code runs. Then open the working app.
+Give me pawelmalak/flame with this exact mod: https://github.com/modjolt/flame-simple-icons/tree/ccf77e23c885a7f4c6d314b9dcee92f80ea42f14/simple-icons and nothing else. Its dependencies are in two folders, so set the install command to `npm ci && npm ci --prefix client` before installing. Use ModJolt from its Claude Code plugin; if ModJolt is not installed, stop and ask me to run /plugin install modjolt --marketplace modjolt/modjolt first. Use a fresh copy of the flame version the mod names. Show me what the mod changes and stop for my own approval before any third-party code runs. Then open the working app.
 ```
 
 Nothing from the mod runs until you approve it in your own terminal. The link is pinned to commit `ccf77e23c885a7f4c6d314b9dcee92f80ea42f14`.
