@@ -5,7 +5,7 @@
 
 **Official ModJolt mod.** Not endorsed by the Flame project.
 
-**Not a Mac install.** It has not been checked on Linux yet: its dependencies install in client/; 0.4.0-rc.4 adds subfolder installs (`npm ci --prefix client`), not yet re-verified for this mod.
+**Runs on macOS.** Its checks need a browser, so they do not run on a Mac: ModJolt adds the mod and marks it NOT CHECKED ON THIS MAC. Linux is not recorded.
 
 ![Flame home page with GitHub, Docker, GitLab, Home Assistant, Jellyfin and Nextcloud brand icons next to Material Design icons](images/home-default-theme.png)
 
@@ -19,7 +19,7 @@ Type `si:github`, `si:docker` or any [Simple Icons](https://simpleicons.org) slu
 /plugin install modjolt --marketplace modjolt/modjolt
 ```
 
-**2.** On Linux, paste. It has not been checked there yet. On a Mac, this does not produce a running app.
+**2.** Paste:
 
 ```text
 Give me pawelmalak/flame with this exact mod: https://github.com/modjolt/flame-simple-icons/tree/ccf77e23c885a7f4c6d314b9dcee92f80ea42f14/simple-icons and nothing else. Its dependencies are in two folders, so set the install command to `npm ci && npm ci --prefix client` before installing. Use ModJolt from its Claude Code plugin; if ModJolt is not installed, stop and ask me to run /plugin install modjolt --marketplace modjolt/modjolt first. Use a fresh copy of the flame version the mod names. Show me what the mod changes and stop for my own approval before any third-party code runs. Then open the working app.
@@ -39,10 +39,10 @@ An app or bookmark icon written as `si:<slug>` (or Dashy's `si-<slug>`) shows th
 
 | | Application runtime | Check record |
 |---|---|---|
-| macOS | Not supported. | Not recorded. Not run in the Mac Linux VM either. |
+| macOS | Native. Installed, built and the feature tried on a Mac, 2026-12-15, with ModJolt 0.4.0-rc.6. | Its checks need a browser and do not run on a Mac when you add the mod. They passed on the maintainers' Mac when the mod was saved, 2026-12-12. Code: Flame v2.4.0, mod tree `ccf77e23c885a7f4c6d314b9dcee92f80ea42f14`. Evidence: `simple-icons/images/home-default-theme.png` in that tree. Checks: `simple-icons-render` and `stock-icons-unchanged`. |
 | Linux | The app can run on Linux. | Not recorded. Its dependencies install in client/; 0.4.0-rc.4 adds subfolder installs (`npm ci --prefix client`), not yet re-verified for this mod. |
 
-Checked with Node.js 22. Builds the app before its checks.
+Checked with Node.js 22. Install, in both package folders: npm ci && npm ci --prefix client (set it with `modjolt config install`). Builds the app before its checks.
 
 ## Licence
 
