@@ -5,7 +5,7 @@
 
 **Official ModJolt mod.** Not endorsed by the Flame project.
 
-**Runs on macOS.** Its checks need a browser, so they do not run on a Mac: ModJolt adds the mod and marks it NOT CHECKED ON THIS MAC. Linux is not recorded.
+**Runs on macOS.** Its checks need a browser, so they do not run on a Mac: ModJolt adds the mod and marks it NOT CHECKED ON THIS MAC. Not tried on Linux yet.
 
 ![Flame home page with GitHub, Docker, GitLab, Home Assistant, Jellyfin and Nextcloud brand icons next to Material Design icons](images/home-default-theme.png)
 
