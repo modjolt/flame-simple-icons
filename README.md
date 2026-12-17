@@ -11,6 +11,8 @@
 
 Type `si:github`, `si:docker` or any [Simple Icons](https://simpleicons.org) slug as an app or bookmark icon in [Flame](https://github.com/pawelmalak/flame) **v2.4.0**, and Flame draws that brand's logo, like its Material Design icons.
 
+**Asked for in** [flame #364](https://github.com/pawelmalak/flame/issues/364) ([our answer](https://github.com/pawelmalak/flame/issues/364#issuecomment-7654950478)).
+
 ## Install
 
 **1.** Once, in Claude Code:
