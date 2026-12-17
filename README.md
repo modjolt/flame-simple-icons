@@ -5,8 +5,6 @@
 
 **Official ModJolt mod.** Not endorsed by the Flame project.
 
-**Runs on macOS.** Its checks need a browser, so they do not run on a Mac: ModJolt adds the mod and marks it NOT CHECKED ON THIS MAC. Not tried on Linux yet.
-
 ![Flame home page with GitHub, Docker, GitLab, Home Assistant, Jellyfin and Nextcloud brand icons next to Material Design icons](images/home-default-theme.png)
 
 Type `si:github`, `si:docker` or any [Simple Icons](https://simpleicons.org) slug as an app or bookmark icon in [Flame](https://github.com/pawelmalak/flame) **v2.4.0**, and Flame draws that brand's logo, like its Material Design icons.
@@ -14,6 +12,8 @@ Type `si:github`, `si:docker` or any [Simple Icons](https://simpleicons.org) slu
 **Asked for in** [flame #364](https://github.com/pawelmalak/flame/issues/364) ([our answer](https://github.com/pawelmalak/flame/issues/364#issuecomment-7654950478)).
 
 ## Install
+
+**Runs on macOS.** Its checks need a browser, so they do not run on a Mac: ModJolt adds the mod and marks it NOT CHECKED ON THIS MAC. Not tried on Linux yet.
 
 **1.** Once, in Claude Code:
 
