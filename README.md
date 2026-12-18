@@ -3,7 +3,7 @@
 <!-- modjolt:generated start -->
 <img src="images/modjolt-mark.png" alt="ModJolt" width="160">
 
-**Official ModJolt mod.** Not endorsed by the Flame project.
+**Official [ModJolt](https://github.com/modjolt/modjolt) mod.** ModJolt: you describe the feature you want in an app, Claude Code builds it, and ModJolt keeps it working when the app updates. Not endorsed by the Flame project.
 
 ![Flame home page with GitHub, Docker, GitLab, Home Assistant, Jellyfin and Nextcloud brand icons next to Material Design icons](images/home-default-theme.png)
 
